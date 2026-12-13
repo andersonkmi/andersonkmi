@@ -3,10 +3,18 @@
 
 ## 👨‍💻 About me
 
-- ⚙️ **Backend:** APIs, microservices, PostgreSQL, Kafka, RabbitMQ, Docker
-- 📊 **Data engineering:** batch pipelines with Apache Spark and Scala
-- ☁️ **Cloud:** AWS
-- 🤖 **AI-assisted engineering:** AI coding agents help me build and maintain my projects
+I'm a software engineer with experience designing, building and maintaining backend systems and data pipelines.
+My work covers:
+
+- ⚙️ **Backend development**: RESTful services and APIs, microservices, relational databases (PostgreSQL), messaging (Kafka, RabbitMQ) and containerized deployments with Docker.
+- 📊 **Data engineering**: batch data processing with Apache Spark and Scala, from data exploration to reusable pipeline libraries.
+- ☁️ **Cloud**: building and running workloads on AWS.
+- 💻 **Programming languages**: Java, Scala, Go, Python and C++.
+
+🤖 I also use **AI coding agents** in my daily workflow to develop new features and maintain existing projects,
+covering refactoring, testing, documentation and code review, while keeping engineering quality and design decisions in my hands.
+
+This profile collects personal projects I build to explore new technologies and sharpen my engineering skills.
 
 ## 🛠️ Tech stack
 
