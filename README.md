@@ -1,4 +1,4 @@
-<h1 align="center">Anderson Ito</h1>
+<h1 align="center">A. K. Matsuki Ito</h1>
 <p align="center"><b>Software Engineer</b> · Backend · Data Engineering · Distributed Systems</p>
 
 ## 👨‍💻 About me
